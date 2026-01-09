@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  background: #0a3d2e;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  padding: 12px;
+}
+
+.logo {
+  width: 220px;
+  margin-bottom: 15px;
+}
+
+.partido {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.partido button {
+  margin: 0 3px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.seleccionado {
+  background: gold;
+  color: black;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+.acciones {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.whatsapp {
+  display: block;
+  margin: 15px;
+  padding: 10px;
+  background: green;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
